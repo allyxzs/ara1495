@@ -1,0 +1,18 @@
+[package]
+name = "ara1495"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1495 Lunar Gateway Planner - local Gateway modules and NRHO orbit planner, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1495"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1495"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
